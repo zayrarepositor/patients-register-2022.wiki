@@ -12,6 +12,7 @@
 ✉ Contact info:
 
 linkedIn ☞ https://www.linkedin.com/in/zayra-velasco
+
 mail ☞ zayra.contacto@gmail.com
 
 ☢ You could check out some snips here:
